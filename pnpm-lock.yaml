@@ -206,8 +206,8 @@ importers:
         specifier: 11.3.0
         version: 11.3.0(@aws-sdk/credential-providers@3.834.0)(bare-buffer@3.7.3)(supports-color@8.1.1)
       mongoose:
-        specifier: 9.12.3
-        version: 9.12.3(@aws-sdk/credential-providers@3.834.0)
+        specifier: 9.13.5
+        version: 9.13.5(@aws-sdk/credential-providers@3.834.0)
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -1635,8 +1635,8 @@ packages:
       socks:
         optional: true
 
-  mongodb@7.8.0:
-    resolution: {integrity: sha512-p2NKagbQ41+daACG/ZSvhTzeAo+DoEyWE9Cmpf/SyP3pTC43+X0mwKE/44PpKtCxp5wOxnXz+t2pXEZRSkt9Yg==}
+  mongodb@7.9.1:
+    resolution: {integrity: sha512-OWtk/bcf8tx4Qe6lB8OsMksOwGGhC2FH+zl5UNwE+L7uz2VQDhCcnJThAvInEaBrEDaSsUWlMRbuFR4/TjF44w==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       '@aws-sdk/credential-providers': ^3.806.0
@@ -1662,8 +1662,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@9.12.3:
-    resolution: {integrity: sha512-b94dToHZfATLkZPsJqjq7h4XdrGq29+aNHHAxzwGEnAMj4phdjd4PrR0Xfy+LJNmKuR7mukzEWsuKC+4qrjdug==}
+  mongoose@9.13.5:
+    resolution: {integrity: sha512-+ZuNeMomvOm5A2SkvHZMzk5nllyw9TCT3bcdzeZFkxOBVJGtKgfHQk5aEuRaYcaB4YMKTwFpaPOCrWFiD9f9xg==}
     engines: {node: '>=20.19.0'}
 
   mpath@0.9.0:
@@ -3704,7 +3704,7 @@ snapshots:
     optionalDependencies:
       '@aws-sdk/credential-providers': 3.834.0
 
-  mongodb@7.8.0(@aws-sdk/credential-providers@3.834.0):
+  mongodb@7.9.1(@aws-sdk/credential-providers@3.834.0):
     dependencies:
       '@mongodb-js/saslprep': 1.6.3
       bson: 7.3.4
@@ -3712,11 +3712,11 @@ snapshots:
     optionalDependencies:
       '@aws-sdk/credential-providers': 3.834.0
 
-  mongoose@9.12.3(@aws-sdk/credential-providers@3.834.0):
+  mongoose@9.13.5(@aws-sdk/credential-providers@3.834.0):
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
-      mongodb: 7.8.0(@aws-sdk/credential-providers@3.834.0)
+      mongodb: 7.9.1(@aws-sdk/credential-providers@3.834.0)
       mpath: 0.9.0
       mquery: 6.0.1
       ms: 2.1.3
