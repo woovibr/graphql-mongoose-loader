@@ -18,7 +18,7 @@
     "graphql-relay": "0.11.0",
     "lint-staged": "17.6.1",
     "mongodb-memory-server": "11.3.0",
-    "mongoose": "9.12.3",
+    "mongoose": "9.13.5",
     "prettier": "3.10.1",
     "typescript": "7.0.2",
     "uuid": "^14.0.3",
